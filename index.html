@@ -1,0 +1,941 @@
+﻿<!doctype html>
+<html lang="fr" data-theme="light" data-lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio de Grace Caleb OKAMBA, developpeur web full-stack base a Rabat, Maroc."
+    />
+    <meta
+      name="keywords"
+      content="portfolio, developpeur full-stack, Grace Caleb OKAMBA, JavaScript, Node.js, PHP, Rabat"
+    />
+    <meta name="author" content="Grace Caleb OKAMBA" />
+    <meta name="robots" content="index,follow" />
+    <meta name="theme-color" content="#C84B1F" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Grace Caleb OKAMBA | Portfolio" />
+    <meta
+      property="og:description"
+      content="Developpeur Web Full-Stack - projets, competences, experiences et contact."
+    />
+    <meta property="og:image" content="assets/logo.svg" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Grace Caleb OKAMBA | Portfolio" />
+    <meta
+      name="twitter:description"
+      content="Developpeur Web Full-Stack - projets, competences, experiences et contact."
+    />
+    <meta name="twitter:image" content="assets/logo.svg" />
+    <title>Grace Caleb OKAMBA</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="apple-touch-icon" href="assets/logo.svg" />
+    <link rel="manifest" href="assets/site.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div id="cur"></div>
+
+    <!-- NAV -->
+    <nav>
+      <div class="nav-logo">
+        <img src="assets/logo.svg" alt="Logo GCO" />GCO<em>.</em>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#accueil" data-i18n="nav.home">Accueil</a></li>
+        <li><a href="#apropos" data-i18n="nav.about">À propos</a></li>
+        <li><a href="#competences" data-i18n="nav.skills">Compétences</a></li>
+        <li><a href="#formations" data-i18n="nav.edu">Formations</a></li>
+        <li><a href="#experiences" data-i18n="nav.exp">Expériences</a></li>
+        <li><a href="#projets" data-i18n="nav.projects">Projets</a></li>
+        <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <button class="pill-btn" id="langBtn">
+          <i class="fas fa-globe"></i><span id="langLbl">EN</span>
+        </button>
+        <button class="pill-btn" id="themeBtn">
+          <i class="fas fa-sun" id="themeIco"></i
+          ><span id="themeLbl" data-i18n="theme.dark">Sombre</span>
+        </button>
+        <button class="ham" id="ham">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+    <div class="mob" id="mobMenu">
+      <a href="#accueil" onclick="closeM()" data-i18n="nav.home">Accueil</a>
+      <a href="#apropos" onclick="closeM()" data-i18n="nav.about">À propos</a>
+      <a href="#competences" onclick="closeM()" data-i18n="nav.skills"
+        >Compétences</a
+      >
+      <a href="#formations" onclick="closeM()" data-i18n="nav.edu"
+        >Formations</a
+      >
+      <a href="#experiences" onclick="closeM()" data-i18n="nav.exp"
+        >Expériences</a
+      >
+      <a href="#projets" onclick="closeM()" data-i18n="nav.projects">Projets</a>
+      <a href="#contact" onclick="closeM()" data-i18n="nav.contact">Contact</a>
+    </div>
+
+    <!-- ═══ HERO ═══════════════════════════════════════════ -->
+    <section id="accueil">
+      <div class="container" style="position: relative">
+        <div class="hero-inner">
+          <div class="hero-left">
+            <div class="hero-badge reveal">
+              <span class="pulse"></span>
+              <span data-i18n="hero.avail"
+                >Disponible pour de nouvelles opportunités</span
+              >
+            </div>
+            <h1 class="hero-name reveal" style="transition-delay: 0.1s">
+              <i>Grace</i><br />Caleb<br />OKAMBA
+            </h1>
+            <p class="hero-sub reveal" style="transition-delay: 0.2s">
+              <strong data-i18n="hero.role">Développeur Web Full-Stack</strong>
+              —
+              <span data-i18n="hero.desc"
+                >Master 1 Ingénierie des Systèmes Informatiques · Altwork ·
+                Rabat, Maroc</span
+              >
+            </p>
+            <div class="hero-actions reveal" style="transition-delay: 0.3s">
+              <a href="#contact" class="btn btn-solid" data-i18n="hero.cta1"
+                >Me contacter</a
+              >
+              <a
+                href="./assets/CV_Grace Caleb_OKAMBA.pdf"
+                class="btn btn-line"
+                id="dlCV"
+                ><i class="fas fa-arrow-down"></i>
+                <span data-i18n="hero.cta2">Télécharger CV</span></a
+              >
+            </div>
+            <div class="hero-socials reveal" style="transition-delay: 0.4s">
+              <a
+                href="https://github.com/caleb-okamba"
+                target="_blank"
+                class="sc"
+                ><i class="fab fa-github"></i
+              ></a>
+              <a
+                href="https://linkedin.com/in/caleb-okamba"
+                target="_blank"
+                class="sc"
+                ><i class="fab fa-linkedin-in"></i
+              ></a>
+              <a href="mailto:Okamba42@gmail.com" class="sc"
+                ><i class="fas fa-envelope"></i
+              ></a>
+              <a href="tel:+212706405308" class="sc"
+                ><i class="fas fa-phone"></i
+              ></a>
+            </div>
+          </div>
+          <div class="hero-stats reveal" style="transition-delay: 0.25s">
+            <div class="hstat">
+              <div class="hstat-n">2+</div>
+              <div class="hstat-l" data-i18n="stat.years">Ans d'exp.</div>
+            </div>
+            <div class="hstat">
+              <div class="hstat-n">10+</div>
+              <div class="hstat-l" data-i18n="stat.proj">Projets</div>
+            </div>
+            <div class="hstat">
+              <div class="hstat-n">15+</div>
+              <div class="hstat-l" data-i18n="stat.tech">Technos</div>
+            </div>
+            <div class="hstat">
+              <div class="hstat-n">3</div>
+              <div class="hstat-l" data-i18n="stat.lang">Langues</div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-number" aria-hidden="true">GCO</div>
+      </div>
+      <div class="marquee-strip">
+        <div class="marquee-inner" id="mq"></div>
+      </div>
+    </section>
+
+    <!-- ═══ À PROPOS ════════════════════════════════════════ -->
+    <section id="apropos">
+      <div class="container">
+        <div class="s-eyebrow reveal" data-i18n="nav.about">À propos</div>
+        <h2 class="s-title reveal" data-i18n="about.title">
+          Développeur<br /><em style="font-style: italic; color: var(--accent)"
+            >passionné</em
+          >
+        </h2>
+        <div class="bento">
+          <div class="bento-card bc-intro reveal">
+            <div class="bc-title" data-i18n="about.lbl.intro">BIO</div>
+            <p class="about-body" data-i18n="about.p1">
+              Passionné par le développement web et les nouvelles technologies,
+              je suis actuellement en
+              <strong>Master 1 Ingénierie des Systèmes Informatiques</strong> à
+              SupMTI Rabat, tout en exerçant comme développeur chez
+              <strong>Altwork</strong>.
+            </p>
+            <br />
+            <p class="about-body" data-i18n="about.p2">
+              Titulaire d'une
+              <strong
+                >Licence en Sciences Mathématiques et Informatiques</strong
+              >
+              (Faculté des Sciences de Rabat), j'allie rigueur analytique et
+              créativité technique pour concevoir des solutions web robustes.
+              Curieux, autonome, musicien (guitare &amp; piano).
+            </p>
+            <div class="pills" style="margin-top: 1.4rem">
+              <span class="pill" data-i18n="sk.analytical">Analytique</span>
+              <span class="pill" data-i18n="sk.team">Esprit d'équipe</span>
+              <span class="pill" data-i18n="sk.curious">Curieux</span>
+              <span class="pill" data-i18n="sk.auto">Autonome</span>
+              <span class="pill" data-i18n="sk.comm">Communicant</span>
+              <span class="pill" data-i18n="sk.creative">Créatif</span>
+              <span class="pill" data-i18n="sk.adapt">Adaptable</span>
+            </div>
+          </div>
+          <div
+            class="bento-card bc-status reveal"
+            style="transition-delay: 0.08s"
+          >
+            <div class="bc-title" data-i18n="about.lbl.status">STATUT</div>
+            <div class="status-big" data-i18n="about.status">
+              <span class="avail-dot"></span>Disponible
+            </div>
+            <div class="status-sub" data-i18n="about.status.sub">
+              Développeur Web / Mobile chez Altwork, Rabat. Ouvert aux
+              opportunités freelance et temps plein.
+            </div>
+          </div>
+          <div
+            class="bento-card bc-lang reveal"
+            style="transition-delay: 0.12s"
+          >
+            <div class="bc-title" data-i18n="about.lbl.lang">LANGUES</div>
+            <div class="lang-row" style="margin-top: 0.5rem">
+              <div class="lang-top">
+                <span>Français</span
+                ><span class="lang-pct" data-i18n="lang.flu">Courant</span>
+              </div>
+              <div class="bar">
+                <div class="bar-f" style="width: 95%"></div>
+              </div>
+            </div>
+            <div class="lang-row">
+              <div class="lang-top">
+                <span>Portugais</span
+                ><span class="lang-pct" data-i18n="lang.flu">Courant</span>
+              </div>
+              <div class="bar">
+                <div class="bar-f" style="width: 90%"></div>
+              </div>
+            </div>
+            <div class="lang-row">
+              <div class="lang-top">
+                <span>Anglais</span
+                ><span class="lang-pct" data-i18n="lang.int"
+                  >Intermédiaire</span
+                >
+              </div>
+              <div class="bar">
+                <div class="bar-f" style="width: 70%"></div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="bento-card bc-soft1 reveal"
+            style="transition-delay: 0.16s"
+          >
+            <div class="soft-icon">🎸</div>
+            <div class="soft-title" data-i18n="about.lbl.music">Musique</div>
+            <div class="soft-desc" data-i18n="about.soft1.desc">
+              Guitare &amp; Piano — la même logique créatrice que le code.
+            </div>
+          </div>
+          <div
+            class="bento-card bc-soft2 reveal"
+            style="transition-delay: 0.2s"
+          >
+            <div class="soft-icon">📖</div>
+            <div class="soft-title" data-i18n="about.lbl.read">Lecture</div>
+            <div class="soft-desc" data-i18n="about.soft2.desc">
+              Veille technologique constante et curiosité intellectuelle.
+            </div>
+          </div>
+          <div
+            class="bento-card bc-soft3 reveal"
+            style="transition-delay: 0.24s"
+          >
+            <div class="soft-icon">🌍</div>
+            <div class="soft-title" data-i18n="about.lbl.net">Réseaux</div>
+            <div class="soft-desc" data-i18n="about.soft3.desc">
+              Réseaux sociaux &amp; digital — passionné de nouvelles tendances.
+            </div>
+          </div>
+          <div
+            class="bento-card bc-quote reveal"
+            style="transition-delay: 0.28s"
+          >
+            <div class="bc-title" data-i18n="about.lbl.quote">DEVISE</div>
+            <div class="quote-text" data-i18n="about.quote">
+              "Relever des défis complexes en équipe pour concevoir des
+              solutions performantes."
+            </div>
+            <div class="quote-src">— Grace Caleb OKAMBA</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ COMPÉTENCES ══════════════════════════════════════ -->
+    <section id="competences">
+      <div class="container">
+        <div class="s-eyebrow reveal" data-i18n="nav.skills">Compétences</div>
+        <h2 class="s-title reveal" data-i18n="skills.title">
+          Stack<br /><em style="font-style: italic; color: var(--accent)"
+            >technique</em
+          >
+        </h2>
+        <div class="sk-tabs reveal">
+          <button class="sk-tab on" data-tab="fe" data-i18n="sk.fe">
+            Front-end
+          </button>
+          <button class="sk-tab" data-tab="be" data-i18n="sk.be">
+            Back-end
+          </button>
+          <button class="sk-tab" data-tab="soft" data-i18n="sk.soft">
+            Dev logiciel
+          </button>
+          <button class="sk-tab" data-tab="net" data-i18n="sk.net">
+            Réseaux
+          </button>
+          <button class="sk-tab" data-tab="tools" data-i18n="sk.tools">
+            Outils
+          </button>
+        </div>
+        <div class="sk-panel on" id="tab-fe">
+          <div class="sk-card reveal">
+            <span class="sk-icon">🌐</span>
+            <div class="sk-name">HTML5</div>
+            <div class="sk-lvl" data-i18n="lvl.adv">Avancé</div>
+          </div>
+          <div class="sk-card reveal" style="transition-delay: 0.04s">
+            <span class="sk-icon">🎨</span>
+            <div class="sk-name">CSS3</div>
+            <div class="sk-lvl" data-i18n="lvl.adv">Avancé</div>
+          </div>
+          <div class="sk-card reveal" style="transition-delay: 0.08s">
+            <span class="sk-icon">⚡</span>
+            <div class="sk-name">JavaScript</div>
+            <div class="sk-lvl" data-i18n="lvl.adv">Avancé</div>
+          </div>
+          <div class="sk-card reveal" style="transition-delay: 0.12s">
+            <span class="sk-icon">💎</span>
+            <div class="sk-name">jQuery</div>
+            <div class="sk-lvl" data-i18n="lvl.mid">Intermédiaire</div>
+          </div>
+          <div class="sk-card reveal" style="transition-delay: 0.16s">
+            <span class="sk-icon">🅱️</span>
+            <div class="sk-name">Bootstrap</div>
+            <div class="sk-lvl" data-i18n="lvl.adv">Avancé</div>
+          </div>
+          <div class="sk-card reveal" style="transition-delay: 0.2s">
+            <span class="sk-icon">🫧</span>
+            <div class="sk-name">Bubble.io</div>
+            <div class="sk-lvl" data-i18n="lvl.mid">Intermédiaire</div>
+          </div>
+        </div>
+        <div class="sk-panel" id="tab-be">
+          <div class="sk-card reveal">
+            <span class="sk-icon">🟢</span>
+            <div class="sk-name">Node.js</div>
+            <div class="sk-lvl" data-i18n="lvl.mid">Intermédiaire</div>
+          </div>
+          <div class="sk-card reveal" style="transition-delay: 0.04s">
+            <span class="sk-icon">🚂</span>
+            <div class="sk-name">Express.js</div>
+            <div class="sk-lvl" data-i18n="lvl.mid">Intermédiaire</div>
+          </div>
+          <div class="sk-card reveal" style="transition-delay: 0.08s">
+            <span class="sk-icon">🐘</span>
+            <div class="sk-name">PHP</div>
+            <div class="sk-lvl" data-i18n="lvl.mid">Intermédiaire</div>
+          </div>
+          <div class="sk-card reveal" style="transition-delay: 0.12s">
+            <span class="sk-icon">🗄️</span>
+            <div class="sk-name">MySQL</div>
+            <div class="sk-lvl" data-i18n="lvl.mid">Intermédiaire</div>
+          </div>
+          <div class="sk-card reveal" style="transition-delay: 0.16s">
+            <span class="sk-icon">🍃</span>
+            <div class="sk-name">MongoDB</div>
+            <div class="sk-lvl" data-i18n="lvl.beg">Débutant+</div>
+          </div>
+          <div class="sk-card reveal" style="transition-delay: 0.2s">
+            <span class="sk-icon">🔧</span>
+            <div class="sk-name">Xano</div>
+            <div class="sk-lvl" data-i18n="lvl.mid">Intermédiaire</div>
+          </div>
+        </div>
+        <div class="sk-panel" id="tab-soft">
+          <div class="sk-card reveal">
+            <span class="sk-icon">⚙️</span>
+            <div class="sk-name">Langage C</div>
+            <div class="sk-lvl" data-i18n="lvl.mid">Intermédiaire</div>
+          </div>
+          <div class="sk-card reveal" style="transition-delay: 0.04s">
+            <span class="sk-icon">☕</span>
+            <div class="sk-name">Java</div>
+            <div class="sk-lvl" data-i18n="lvl.mid">Intermédiaire</div>
+          </div>
+          <div class="sk-card reveal" style="transition-delay: 0.08s">
+            <span class="sk-icon">🧮</span>
+            <div class="sk-name">Algorithmique</div>
+            <div class="sk-lvl" data-i18n="lvl.solid">Solide</div>
+          </div>
+        </div>
+        <div class="sk-panel" id="tab-net">
+          <div class="sk-card reveal">
+            <span class="sk-icon">🌍</span>
+            <div class="sk-name">OSI / TCP-IP</div>
+            <div class="sk-lvl" data-i18n="lvl.solid">Solide</div>
+          </div>
+          <div class="sk-card reveal" style="transition-delay: 0.04s">
+            <span class="sk-icon">📡</span>
+            <div class="sk-name">Adressage IP</div>
+            <div class="sk-lvl">IPv4 / IPv6</div>
+          </div>
+          <div class="sk-card reveal" style="transition-delay: 0.08s">
+            <span class="sk-icon">🔀</span>
+            <div class="sk-name">VLAN / NAT</div>
+            <div class="sk-lvl">STP, DHCP</div>
+          </div>
+          <div class="sk-card reveal" style="transition-delay: 0.12s">
+            <span class="sk-icon">🖥️</span>
+            <div class="sk-name">Packet Tracer</div>
+            <div class="sk-lvl" data-i18n="lvl.mid">Intermédiaire</div>
+          </div>
+          <div class="sk-card reveal" style="transition-delay: 0.16s">
+            <span class="sk-icon">🔐</span>
+            <div class="sk-name">DNS / HTTP</div>
+            <div class="sk-lvl" data-i18n="lvl.solid">Solide</div>
+          </div>
+        </div>
+        <div class="sk-panel" id="tab-tools">
+          <div class="sk-card reveal">
+            <span class="sk-icon">🐙</span>
+            <div class="sk-name">Git / GitHub</div>
+            <div class="sk-lvl" data-i18n="lvl.mid">Intermédiaire</div>
+          </div>
+          <div class="sk-card reveal" style="transition-delay: 0.04s">
+            <span class="sk-icon">💻</span>
+            <div class="sk-name">Bash / CLI</div>
+            <div class="sk-lvl" data-i18n="lvl.mid">Intermédiaire</div>
+          </div>
+          <div class="sk-card reveal" style="transition-delay: 0.08s">
+            <span class="sk-icon">📦</span>
+            <div class="sk-name">NPM</div>
+            <div class="sk-lvl" data-i18n="lvl.solid">Solide</div>
+          </div>
+          <div class="sk-card reveal" style="transition-delay: 0.12s">
+            <span class="sk-icon">🚀</span>
+            <div class="sk-name">Vercel / Heroku</div>
+            <div class="sk-lvl" data-i18n="tools.dep">Déploiement</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ FORMATIONS ══════════════════════════════════════ -->
+    <section id="formations">
+      <div class="container">
+        <div class="s-eyebrow reveal" data-i18n="nav.edu">Formations</div>
+        <h2 class="s-title reveal" data-i18n="edu.title">
+          Parcours<br /><em style="font-style: italic; color: var(--accent)"
+            >académique</em
+          >
+        </h2>
+        <div class="tl-wrap">
+          <div>
+            <div class="tl-col-label reveal" data-i18n="edu.col.edu">
+              ÉDUCATION
+            </div>
+            <div class="tl-item reveal">
+              <div class="tl-date" data-i18n="edu.e1.date">
+                Depuis oct. 2026
+              </div>
+              <div class="tl-title" data-i18n="edu.e1.title">
+                Master 1 — Ingénierie des Systèmes Informatiques
+              </div>
+              <div class="tl-org">SupMTI · Rabat</div>
+              <div class="tl-desc" data-i18n="edu.e1.desc">
+                Architecture des systèmes, développement avancé et gestion de
+                projets informatiques.
+              </div>
+              <div class="tl-tags">
+                <span class="tl-tag">Systèmes</span
+                ><span class="tl-tag">Réseaux</span
+                ><span class="tl-tag" data-i18n="tag.wip">En cours</span>
+              </div>
+            </div>
+            <div class="tl-item reveal" style="transition-delay: 0.1s">
+              <div class="tl-date" data-i18n="edu.e2.date">
+                Oct. 2021 – Juil. 2025
+              </div>
+              <div class="tl-title" data-i18n="edu.e2.title">
+                Licence — Sciences Mathématiques et Informatique
+              </div>
+              <div class="tl-org">Faculté des Sciences de Rabat</div>
+              <div class="tl-desc" data-i18n="edu.e2.desc">
+                Algorithmique, C/Java, mathématiques appliquées et bases de
+                données.
+              </div>
+              <div class="tl-tags">
+                <span class="tl-tag">Maths</span
+                ><span class="tl-tag">C / Java</span
+                ><span class="tl-tag">BDD</span>
+              </div>
+            </div>
+            <div class="tl-item reveal" style="transition-delay: 0.15s">
+              <div class="tl-date" data-i18n="edu.e4.date">
+                Sep. 2020 – Juin 2021
+              </div>
+              <div class="tl-title" data-i18n="edu.e4.title">
+                Baccalauréat Général Français
+              </div>
+              <div class="tl-org">Le Petit Collège · Rabat</div>
+              <div class="tl-desc" data-i18n="edu.e4.desc">
+                Baccalauréat général obtenu avec mention.
+              </div>
+              <div class="tl-tags"><span class="tl-tag">Général</span></div>
+            </div>
+          </div>
+          <div>
+            <div class="tl-col-label reveal" data-i18n="edu.col.cert">
+              CERTIFICATIONS
+            </div>
+            <div class="tl-item reveal">
+              <div class="tl-date" data-i18n="edu.e3.date">
+                Oct. 2024 – Fév. 2025
+              </div>
+              <div class="tl-title" data-i18n="edu.e3.title">
+                Full-Stack Web Development Bootcamp
+              </div>
+              <div class="tl-org">
+                Udemy · <span data-i18n="edu.online">En ligne</span> · Certifié
+              </div>
+              <div class="tl-desc" data-i18n="edu.e3.desc">
+                HTML5, CSS3, JS ES6, Bootstrap, Node.js, Express, MongoDB,
+                Git/GitHub et déploiement cloud.
+              </div>
+              <div class="tl-tags">
+                <span class="tl-tag">HTML/CSS/JS</span
+                ><span class="tl-tag">Node.js</span
+                ><span class="tl-tag">MongoDB</span
+                ><span class="tl-tag">Express</span>
+              </div>
+            </div>
+            <div
+              class="tl-item reveal"
+              style="transition-delay: 0.1s"
+              style="background: var(--tag-bg); border-color: var(--tag-border)"
+            >
+              <div class="tl-date" data-i18n="edu.cert.date">2023</div>
+              <div class="tl-title" data-i18n="edu.cert.title">
+                Développement Web — HTML+CSS+PHP+MySQL
+              </div>
+              <div class="tl-org">IT Pour Tous · Rabat</div>
+              <div class="tl-desc" data-i18n="edu.cert.desc">
+                Formation pratique avec conception de sites web et gestion de
+                bases de données relationnelles.
+              </div>
+              <div class="tl-tags">
+                <span class="tl-tag">HTML/CSS</span
+                ><span class="tl-tag">PHP</span
+                ><span class="tl-tag">MySQL</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ EXPÉRIENCES ══════════════════════════════════════ -->
+    <section id="experiences">
+      <div class="container">
+        <div class="s-eyebrow reveal" data-i18n="nav.exp">Expériences</div>
+        <h2 class="s-title reveal" data-i18n="exp.title">
+          Parcours<br /><em style="font-style: italic; color: var(--accent)"
+            >professionnel</em
+          >
+        </h2>
+        <div class="exp-grid">
+          <div class="exp-card reveal">
+            <div class="exp-accent-bar"></div>
+            <div class="exp-head">
+              <div class="exp-co">Altwork</div>
+              <span class="badge b-now" data-i18n="badge.now">En poste</span>
+            </div>
+            <div class="exp-role" data-i18n="exp.e1.role">
+              Développeur Web / Mobile
+            </div>
+            <div class="exp-period">
+              <span data-i18n="exp.e1.period"
+                >Juillet 2025 – Aujourd'hui · Rabat</span
+              >
+            </div>
+            <div class="exp-desc" data-i18n="exp.e1.desc">
+              Développement et maintenance d'applications web et mobiles.
+              Participation aux cycles complets, de la conception à la mise en
+              production.
+            </div>
+            <div class="exp-techs">
+              <span class="exp-tech">JS</span
+              ><span class="exp-tech">Node.js</span
+              ><span class="exp-tech">MySQL</span
+              ><span class="exp-tech">Mobile</span>
+            </div>
+          </div>
+          <div class="exp-card reveal" style="transition-delay: 0.1s">
+            <div class="exp-accent-bar"></div>
+            <div class="exp-head">
+              <div class="exp-co">Soten Technology</div>
+              <span class="badge b-past" data-i18n="badge.free">Freelance</span>
+            </div>
+            <div class="exp-role" data-i18n="exp.e2.role">
+              Développeur Web Freelance
+            </div>
+            <div class="exp-period">
+              <span data-i18n="exp.e2.period"
+                >Oct. 2023 – Jan. 2024 · Chine (remote)</span
+              >
+            </div>
+            <div class="exp-desc" data-i18n="exp.e2.desc">
+              Mission freelance pour une entreprise technologique chinoise.
+              Développement de fonctionnalités web à distance dans un contexte
+              international.
+            </div>
+            <div class="exp-techs">
+              <span class="exp-tech">HTML/CSS</span
+              ><span class="exp-tech">JS</span><span class="exp-tech">PHP</span>
+            </div>
+          </div>
+          <div class="exp-card reveal" style="transition-delay: 0.2s">
+            <div class="exp-accent-bar"></div>
+            <div class="exp-head">
+              <div class="exp-co">IT Pour Tous</div>
+              <span class="badge b-past" data-i18n="badge.intern">Stage</span>
+            </div>
+            <div class="exp-role" data-i18n="exp.e3.role">
+              Développement Informatique
+            </div>
+            <div class="exp-period">
+              <span data-i18n="exp.e3.period"
+                >Juin 2023 – Déc. 2023 · Rabat</span
+              >
+            </div>
+            <div class="exp-desc" data-i18n="exp.e3.desc">
+              Conception de sites web (HTML, CSS, PHP, MySQL). Développement
+              d'un blog complet et gestion de bases de données.
+            </div>
+            <div class="exp-techs">
+              <span class="exp-tech">HTML/CSS</span
+              ><span class="exp-tech">PHP</span
+              ><span class="exp-tech">MySQL</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ PROJETS ══════════════════════════════════════════ -->
+    <section id="projets">
+      <div class="container">
+        <div class="s-eyebrow reveal" data-i18n="nav.projects">Projets</div>
+        <h2 class="s-title reveal" data-i18n="proj.title">
+          Réalisations<br /><em style="font-style: italic; color: var(--accent)"
+            >récentes</em
+          >
+        </h2>
+        <div class="proj-grid">
+          <div class="proj-card reveal">
+            <div class="proj-thumb pt1">
+              <div class="proj-num">01</div>
+              <div class="proj-icon">📰</div>
+            </div>
+            <div class="proj-body">
+              <div class="proj-title" data-i18n="p1.t">Blog IT Pour Tous</div>
+              <div class="proj-desc" data-i18n="p1.d">
+                Blog complet avec CMS, authentification, commentaires et
+                catégories. Développé mai–oct. 2023.
+              </div>
+              <div class="proj-stack">
+                <span class="p-tag">HTML/CSS</span><span class="p-tag">PHP</span
+                ><span class="p-tag">MySQL</span
+                ><span class="p-tag">Bootstrap</span>
+              </div>
+            </div>
+          </div>
+          <div class="proj-card reveal" style="transition-delay: 0.08s">
+            <div class="proj-thumb pt2">
+              <div class="proj-num">02</div>
+              <div class="proj-icon">🛒</div>
+            </div>
+            <div class="proj-body">
+              <div class="proj-title" data-i18n="p2.t">E-Commerce Platform</div>
+              <div class="proj-desc" data-i18n="p2.d">
+                Application e-commerce avec catalogue produits, panier, gestion
+                des commandes et dashboard admin.
+              </div>
+              <div class="proj-stack">
+                <span class="p-tag">Node.js</span
+                ><span class="p-tag">Express</span
+                ><span class="p-tag">MongoDB</span><span class="p-tag">JS</span>
+              </div>
+            </div>
+          </div>
+          <div class="proj-card reveal" style="transition-delay: 0.16s">
+            <div class="proj-thumb pt3">
+              <div class="proj-num">03</div>
+              <div class="proj-icon">📋</div>
+            </div>
+            <div class="proj-body">
+              <div class="proj-title" data-i18n="p3.t">Task Manager App</div>
+              <div class="proj-desc" data-i18n="p3.d">
+                Kanban board avec priorités, deadlines et notifications.
+                Interface mobile-first responsive.
+              </div>
+              <div class="proj-stack">
+                <span class="p-tag">JS ES6</span><span class="p-tag">Xano</span
+                ><span class="p-tag">Bubble.io</span
+                ><span class="p-tag">CSS3</span>
+              </div>
+            </div>
+          </div>
+          <div class="proj-card reveal" style="transition-delay: 0.08s">
+            <div class="proj-thumb pt4">
+              <div class="proj-num">04</div>
+              <div class="proj-icon">🌐</div>
+            </div>
+            <div class="proj-body">
+              <div class="proj-title" data-i18n="p4.t">Network Dashboard</div>
+              <div class="proj-desc" data-i18n="p4.d">
+                Visualisation de topologies réseau : TCP/IP, VLAN, routage.
+                Outil pédagogique interactif.
+              </div>
+              <div class="proj-stack">
+                <span class="p-tag">HTML5</span
+                ><span class="p-tag">Canvas API</span
+                ><span class="p-tag">JS</span><span class="p-tag">TCP/IP</span>
+              </div>
+            </div>
+          </div>
+          <div class="proj-card reveal" style="transition-delay: 0.16s">
+            <div class="proj-thumb pt5">
+              <div class="proj-num">05</div>
+              <div class="proj-icon">🎓</div>
+            </div>
+            <div class="proj-body">
+              <div class="proj-title" data-i18n="p5.t">E-Learning Platform</div>
+              <div class="proj-desc" data-i18n="p5.d">
+                Plateforme de cours en ligne avec quiz, progression des
+                étudiants et certificats automatiques.
+              </div>
+              <div class="proj-stack">
+                <span class="p-tag">Node.js</span
+                ><span class="p-tag">MySQL</span
+                ><span class="p-tag">Bootstrap</span
+                ><span class="p-tag">jQuery</span>
+              </div>
+            </div>
+          </div>
+          <div class="proj-card reveal" style="transition-delay: 0.24s">
+            <div class="proj-thumb pt6">
+              <div class="proj-num">06</div>
+              <div class="proj-icon">📊</div>
+            </div>
+            <div class="proj-body">
+              <div class="proj-title" data-i18n="p6.t">Analytics Dashboard</div>
+              <div class="proj-desc" data-i18n="p6.d">
+                Tableau de bord analytique avec graphiques temps réel, filtres
+                dynamiques et exports.
+              </div>
+              <div class="proj-stack">
+                <span class="p-tag">JS</span><span class="p-tag">Chart.js</span
+                ><span class="p-tag">Node.js</span
+                ><span class="p-tag">REST API</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ CONTACT ══════════════════════════════════════════ -->
+    <section id="contact">
+      <div class="container">
+        <div class="s-eyebrow reveal" data-i18n="nav.contact">Contact</div>
+        <h2 class="s-title reveal" data-i18n="contact.title">
+          Travaillons<br /><em style="font-style: italic; color: var(--accent)"
+            >ensemble</em
+          >
+        </h2>
+        <div class="contact-grid">
+          <div>
+            <div class="contact-left reveal">
+              <h3 data-i18n="contact.h3">Prêt pour de nouveaux défis</h3>
+              <p data-i18n="contact.p">
+                Vous avez un projet web, une opportunité de stage ou d'emploi ?
+                N'hésitez pas, je réponds généralement sous 24h.
+              </p>
+            </div>
+            <div
+              class="c-item reveal"
+              style="transition-delay: 0.08s"
+              onclick="copyEmail()"
+            >
+              <div class="c-ico"><i class="fas fa-envelope"></i></div>
+              <div>
+                <div class="c-lbl">Email</div>
+                <div class="c-val">Okamba42@gmail.com</div>
+              </div>
+              <button class="copy-btn"><i class="far fa-copy"></i></button>
+            </div>
+            <div class="c-item reveal" style="transition-delay: 0.13s">
+              <div class="c-ico"><i class="fas fa-phone"></i></div>
+              <div>
+                <div class="c-lbl" data-i18n="c.phone">Téléphone</div>
+                <div class="c-val">+212 706-405308</div>
+              </div>
+            </div>
+            <div class="c-item reveal" style="transition-delay: 0.18s">
+              <div class="c-ico"><i class="fas fa-map-marker-alt"></i></div>
+              <div>
+                <div class="c-lbl" data-i18n="c.loc">Localisation</div>
+                <div class="c-val">Rabat, Maroc</div>
+              </div>
+            </div>
+            <a
+              href="https://github.com/caleb-okamba"
+              target="_blank"
+              style="display: block"
+            >
+              <div class="c-item reveal" style="transition-delay: 0.23s">
+                <div class="c-ico"><i class="fab fa-github"></i></div>
+                <div>
+                  <div class="c-lbl">GitHub</div>
+                  <div class="c-val">@Caleb Okamba</div>
+                </div>
+              </div>
+            </a>
+            <a
+              href="https://linkedin.com/in/caleb-okamba"
+              target="_blank"
+              style="display: block"
+            >
+              <div class="c-item reveal" style="transition-delay: 0.28s">
+                <div class="c-ico"><i class="fab fa-linkedin-in"></i></div>
+                <div>
+                  <div class="c-lbl">LinkedIn</div>
+                  <div class="c-val">@caleb okamba</div>
+                </div>
+              </div>
+            </a>
+          </div>
+          <div class="contact-form reveal" style="transition-delay: 0.15s">
+            <div class="fg-row">
+              <div class="fg">
+                <label data-i18n="f.first">Prénom</label
+                ><input id="fn" type="text" placeholder="Jean" />
+              </div>
+              <div class="fg">
+                <label data-i18n="f.last">Nom</label
+                ><input id="ln" type="text" placeholder="Dupont" />
+              </div>
+            </div>
+            <div class="fg">
+              <label>Email</label
+              ><input id="em" type="email" placeholder="jean@ex.com" />
+            </div>
+            <div class="fg">
+              <label data-i18n="f.sub">Sujet</label
+              ><input id="su" type="text" placeholder="Collaboration..." />
+            </div>
+            <div class="fg">
+              <label>Message</label
+              ><textarea id="ms" placeholder="Bonjour Grace..."></textarea>
+            </div>
+            <button
+              class="btn btn-solid"
+              style="width: 100%; justify-content: center; border-radius: 12px"
+              onclick="sendMsg()"
+            >
+              <i class="fas fa-paper-plane"></i>
+              <span data-i18n="f.send">Envoyer</span>
+            </button>
+            <div class="form-ok" id="fok" data-i18n="f.ok">
+              ✓ Message envoyé ! Je vous répondrai sous 24h.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="f-logo"><img src="assets/logo.svg" alt="Logo GCO" />GCO.</div>
+      <div class="f-copy">
+        &copy; 2026 <span>Grace Caleb OKAMBA</span> ·
+        <span data-i18n="footer.role">Développeur Web</span> · Rabat
+      </div>
+      <div class="f-designed">
+        <span data-i18n="footer.designed">Conçu par</span>
+        <a
+          href="https://code-wave-eight.vercel.app/"
+          target="_blank"
+          rel="noopener noreferrer"
+          >M.G.N CodeWave</a
+        >
+      </div>
+      <div class="f-links">
+        <a href="https://github.com/caleb-okamba" target="_blank" class="f-sc"
+          ><i class="fab fa-github"></i
+        ></a>
+        <a
+          href="https://linkedin.com/in/caleb-okamba"
+          target="_blank"
+          class="f-sc"
+          ><i class="fab fa-linkedin-in"></i
+        ></a>
+        <a href="mailto:Okamba42@gmail.com" class="f-sc"
+          ><i class="fas fa-envelope"></i
+        ></a>
+      </div>
+    </footer>
+
+    <button id="bTop" onclick="window.scrollTo({ top: 0, behavior: 'smooth' })">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+    <div id="toast"></div>
+
+    <script src="js/main.js" defer></script>
+  </body>
+</html>
